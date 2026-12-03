@@ -1,0 +1,6 @@
+tema,situacao,encaminhamento
+SNIS,"Portal da Série Histórica, sem endpoint estável documentado no script",Usar SIDRA 6803 e 6805 como base municipal de água e esgoto
+CEMADEN,"Dados de alertas em painel web, sujeitos a mudança de URL",Solicitar série municipal à Defesa Civil e ao CEMADEN
+ANA,"HidroWeb e estações telemétricas, requerem código de estação",Baixar cota e vazão da estação mais próxima do Paraíba do Sul
+INEA,Licenciamento e qualidade da água em portais distintos,Solicitar dados ao INEA e ao município
+ANEEL,"Dados abertos de geração e distribuição, sem relação direta com data centers",Consultar ANEEL e o licenciamento do Açu

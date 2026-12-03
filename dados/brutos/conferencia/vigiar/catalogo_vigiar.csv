@@ -1,0 +1,30 @@
+tabela,descricao,categoria
+df_anual,Medias anuais PM2.5 por municipio,Qualidade do Ar
+df_mensal,Medias mensais PM2.5 por municipio (com LAT/LON),Qualidade do Ar
+df_dias,Dias acima do limite OMS (PM2.5 > 15 ug/m3),Qualidade do Ar
+df_dias_conama,Dias acima do limite CONAMA (PM2.5 > 50 ug/m3),Qualidade do Ar
+pop,"Populacao residente por municipio, ano e categoria de exposicao",Populacao
+df_muni,"Cadastro de municipios: regiao, UF, coordenadas, nomes",Cadastro
+df_mes,Tabela auxiliar: meses (numero -> nome),Auxiliar
+df_ano,Anos disponiveis na base,Auxiliar
+tb_brasil,Indicadores de saude agregados -- BRASIL,Indicadores de Saude
+tb_uf,Indicadores de saude agregados -- UF,Indicadores de Saude
+tb_muni,"Indicadores de saude por MUNICIPIO (com codigo IBGE, lat, long)",Indicadores de Saude
+tb_fracao,Fracao atribuivel por indicador e desfecho,Indicadores de Saude
+tb_quartis,"Quartis dos indicadores (q1, q2, q3)",Indicadores de Saude
+df_indoor,Exposicao a combustiveis solidos em domicilios (indoor),Exposicao Indoor
+df_indoor_desfecho,Desfechos de saude associados a poluicao indoor,Exposicao Indoor
+medidas,"Medidas calculadas: rankings, medias, alertas, proporcoes (61 colunas)",Medidas
+legenda,Legenda de cores PM2.5 (OMS),Auxiliar
+legenda_conama,Legenda de cores PM2.5 (CONAMA),Auxiliar
+legenda_quartis,Legenda de cores para quartis,Auxiliar
+legenda_indoor,Legenda de cores para exposicao indoor,Auxiliar
+Ano,Seletor de ano (filtro do dashboard),Filtros
+Selecao,Seletor de categoria (filtro do dashboard),Filtros
+referencia,Valores de referencia OMS,Filtros
+referencia_conama,Valores de referencia CONAMA,Filtros
+seletor_indicador,Seletor de indicador de saude,Filtros
+aux_uf,Codigo UF -> nome,Auxiliar
+dados_ate,Data dos ultimos dados disponiveis,Metadados
+last_update,Ultima atualizacao do banco,Metadados
+att_em,Timestamp de atualizacao,Metadados

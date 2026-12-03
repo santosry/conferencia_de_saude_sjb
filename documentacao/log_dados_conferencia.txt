@@ -1,0 +1,77 @@
+[2026-12-03 18:17:05] SIH 2023-01: 330 internações em SJB.
+[2026-12-03 18:17:12] SIH 2023-02: 281 internações em SJB.
+[2026-12-03 18:17:22] SIH 2023-03: 358 internações em SJB.
+[2026-12-03 18:17:29] SIH 2023-04: 337 internações em SJB.
+[2026-12-03 18:17:37] SIH 2023-05: 308 internações em SJB.
+[2026-12-03 18:17:43] SIH 2023-06: 367 internações em SJB.
+[2026-12-03 18:17:50] SIH 2023-07: 347 internações em SJB.
+[2026-12-03 18:17:57] SIH 2023-08: 353 internações em SJB.
+[2026-12-03 18:18:03] SIH 2023-09: 317 internações em SJB.
+[2026-12-03 18:18:09] SIH 2023-10: 357 internações em SJB.
+[2026-12-03 18:18:15] SIH 2023-11: 342 internações em SJB.
+[2026-12-03 18:18:23] SIH 2023-12: 337 internações em SJB.
+[2026-12-03 18:18:29] SIH 2024-01: 314 internações em SJB.
+[2026-12-03 18:18:35] SIH 2024-02: 347 internações em SJB.
+[2026-12-03 18:18:43] SIH 2024-03: 316 internações em SJB.
+[2026-12-03 18:18:49] SIH 2024-04: 328 internações em SJB.
+[2026-12-03 18:18:55] SIH 2024-05: 338 internações em SJB.
+[2026-12-03 18:19:03] SIH 2024-06: 348 internações em SJB.
+[2026-12-03 18:19:09] SIH 2024-07: 348 internações em SJB.
+[2026-12-03 18:19:15] SIH 2024-08: 330 internações em SJB.
+[2026-12-03 18:19:22] SIH 2024-09: 316 internações em SJB.
+[2026-12-03 18:19:28] SIH 2024-10: 319 internações em SJB.
+[2026-12-03 18:19:34] SIH 2024-11: 305 internações em SJB.
+[2026-12-03 18:19:40] SIH 2024-12: 321 internações em SJB.
+[2026-12-03 18:19:46] SIH 2025-01: 380 internações em SJB.
+[2026-12-03 18:19:53] SIH 2025-02: 431 internações em SJB.
+[2026-12-03 18:20:02] SIH 2025-03: 376 internações em SJB.
+[2026-12-03 18:20:19] SIH 2025-04: 387 internações em SJB.
+[2026-12-03 18:20:31] SIH 2025-05: 381 internações em SJB.
+[2026-12-03 18:20:44] SIH 2025-06: 335 internações em SJB.
+[2026-12-03 18:20:58] SIH 2025-07: 401 internações em SJB.
+[2026-12-03 18:21:04] SIH 2025-08: 413 internações em SJB.
+[2026-12-03 18:21:13] SIH 2025-09: 518 internações em SJB.
+[2026-12-03 18:21:29] SIH 2025-10: 421 internações em SJB.
+[2026-12-03 18:21:37] SIH 2025-11: 333 internações em SJB.
+[2026-12-03 18:21:45] SIH 2025-12: 479 internações em SJB.
+[2026-12-03 18:22:52] SIH consolidado: 12819 internações em SJB.
+[2026-12-03 18:23:11] CNES-ST: 76 estabelecimentos em SJB.
+[2026-12-03 18:23:11] CNES-EP: 34 equipes em SJB.
+[2026-12-03 18:23:11] CNES-LT: 10 registros de leitos em SJB.
+[2026-12-03 18:23:25] SINASC 2020: 569 nascimentos em SJB.
+[2026-12-03 18:23:44] SINASC 2021: 544 nascimentos em SJB.
+[2026-12-03 18:24:05] SINASC 2022: 492 nascimentos em SJB.
+[2026-12-03 18:24:25] SINASC 2023: 520 nascimentos em SJB.
+[2026-12-03 18:24:42] SINASC 2024: 493 nascimentos em SJB.
+[2026-12-03 18:24:45] SINASC consolidado: 2618 nascimentos.
+[2026-12-03 18:24:45] SIM: série materno-infantil gerada a partir do arquivo existente.
+[2026-12-03 18:26:04] geobr: malha municipal, setores, área urbana e saúde processados.
+[2026-12-03 18:26:42] Censo 2022: 152 setores com geometria e população.
+[2026-12-03 18:26:51] VIGIAR: 0 indicadores estaduais do RJ.
+[2026-12-03 18:30:07] VIGIAR: a API não retornou São João da Barra; mantidos os indicadores do RJ.
+[2026-12-03 18:30:10] Saneamento: indicadores de água e esgoto gerados.
+[2026-12-03 18:30:10] Rotina de dados da conferência concluída.
+[2026-12-03 18:31:52] SIH consolidado: 12819 internações em SJB.
+[2026-12-03 18:31:53] CNES-ST: 76 estabelecimentos em SJB.
+[2026-12-03 18:31:53] CNES-EP: 34 equipes em SJB.
+[2026-12-03 18:31:53] CNES-LT: 10 registros de leitos em SJB.
+[2026-12-03 18:31:56] SINASC consolidado: 2618 nascimentos.
+[2026-12-03 18:31:57] SIM: série materno-infantil gerada a partir do arquivo existente.
+[2026-12-03 18:33:12] geobr: malha municipal, setores, área urbana e saúde processados.
+[2026-12-03 18:33:31] Censo 2022: 152 setores com geometria e população.
+[2026-12-03 18:33:34] VIGIAR: 0 indicadores estaduais do RJ.
+[2026-12-03 18:33:34] VIGIAR: mantidos os indicadores estaduais do RJ; base municipal limitada pela API.
+[2026-12-03 18:33:36] Saneamento: indicadores de água e esgoto gerados.
+[2026-12-03 18:33:36] Rotina de dados da conferência concluída.
+[2026-12-03 18:33:58] SIH consolidado: 12819 internações em SJB.
+[2026-12-03 18:33:58] CNES-ST: 76 estabelecimentos em SJB.
+[2026-12-03 18:33:58] CNES-EP: 34 equipes em SJB.
+[2026-12-03 18:33:58] CNES-LT: 10 registros de leitos em SJB.
+[2026-12-03 18:33:59] SINASC consolidado: 2618 nascimentos.
+[2026-12-03 18:34:00] SIM: série materno-infantil gerada a partir do arquivo existente.
+[2026-12-03 18:35:34] geobr: malha municipal, setores, área urbana e saúde processados.
+[2026-12-03 18:35:53] Censo 2022: 152 setores com geometria e população.
+[2026-12-03 18:35:56] VIGIAR: 90 indicadores estaduais do RJ.
+[2026-12-03 18:35:56] VIGIAR: mantidos os indicadores estaduais do RJ; base municipal limitada pela API.
+[2026-12-03 18:35:57] Saneamento: indicadores de água e esgoto gerados.
+[2026-12-03 18:35:57] Rotina de dados da conferência concluída.

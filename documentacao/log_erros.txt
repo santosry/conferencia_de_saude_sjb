@@ -1,0 +1,174 @@
+Log de erros e indisponibilidades
+Início: 2026-12-03 15:59:45
+
+[2026-12-03 16:01:24] Estação mais próxima de São João da Barra: A607 - CAMPOS DOS GOYTACAZES (31.6894130702109 km; início 2006-09-25)
+[2026-12-03 16:01:25] Clima 2010: 8229 registros horários baixados.
+[2026-12-03 16:01:42] Clima 2011: 8051 registros horários baixados.
+[2026-12-03 16:02:01] Clima 2012: 8775 registros horários baixados.
+[2026-12-03 16:02:21] Clima 2013: 8298 registros horários baixados.
+[2026-12-03 16:02:41] Clima 2014: 8756 registros horários baixados.
+[2026-12-03 16:03:09] Clima 2015: 8760 registros horários baixados.
+[2026-12-03 16:03:30] Clima 2016: 8784 registros horários baixados.
+[2026-12-03 16:03:50] Clima 2017: 7329 registros horários baixados.
+[2026-12-03 16:04:22] Clima 2018: 8756 registros horários baixados.
+[2026-12-03 16:04:45] Clima 2019: 8760 registros horários baixados.
+[2026-12-03 16:05:06] Clima 2020: 8784 registros horários baixados.
+[2026-12-03 16:05:23] Clima 2021: 8759 registros horários baixados.
+[2026-12-03 16:05:40] Clima 2022: 8728 registros horários baixados.
+[2026-12-03 16:06:06] Clima 2023: 8739 registros horários baixados.
+[2026-12-03 16:06:25] Clima 2024: 8784 registros horários baixados.
+[2026-12-03 16:06:43] Clima 2025: 8756 registros horários baixados.
+[2026-12-03 16:06:51] Arquivo diário salvo: dados/tratados/clima_sjb_2010_2025.csv (5764 linhas).
+[2026-12-03 16:06:52] Arquivo mensal salvo: dados/tratados/clima_sjb_mensal_2010_2025.csv (191 linhas).
+[2026-12-03 16:06:52] Série anual salva para figura.
+[2026-12-03 16:07:11] Estação mais próxima de São João da Barra: A607 - CAMPOS DOS GOYTACAZES (31.6894130702109 km; início 2006-09-25)
+[2026-12-03 16:07:12] Clima 2010: 8229 registros horários baixados.
+[2026-12-03 16:07:12] Clima 2011: 8051 registros horários baixados.
+[2026-12-03 16:07:12] Clima 2012: 8775 registros horários baixados.
+[2026-12-03 16:07:13] Clima 2013: 8298 registros horários baixados.
+[2026-12-03 16:07:13] Clima 2014: 8756 registros horários baixados.
+[2026-12-03 16:07:13] Clima 2015: 8760 registros horários baixados.
+[2026-12-03 16:07:14] Clima 2016: 8784 registros horários baixados.
+[2026-12-03 16:07:14] Clima 2017: 7329 registros horários baixados.
+[2026-12-03 16:07:14] Clima 2018: 8756 registros horários baixados.
+[2026-12-03 16:07:15] Clima 2019: 8760 registros horários baixados.
+[2026-12-03 16:07:16] Clima 2020: 8784 registros horários baixados.
+[2026-12-03 16:07:16] Clima 2021: 8759 registros horários baixados.
+[2026-12-03 16:07:17] Clima 2022: 8728 registros horários baixados.
+[2026-12-03 16:07:18] Clima 2023: 8739 registros horários baixados.
+[2026-12-03 16:07:18] Clima 2024: 8784 registros horários baixados.
+[2026-12-03 16:07:19] Clima 2025: 8756 registros horários baixados.
+[2026-12-03 16:07:24] Arquivo diário salvo: dados/tratados/clima_sjb_2010_2025.csv (5764 linhas).
+[2026-12-03 16:07:24] Arquivo mensal salvo: dados/tratados/clima_sjb_mensal_2010_2025.csv (191 linhas).
+[2026-12-03 16:07:24] Série anual salva para figura.
+[2026-12-03 16:15:26] População: 16 anos; faltantes: 
+[2026-12-03 16:17:23] SINAN dengue 2010: 275 notificações em SJB; 131 confirmadas.
+[2026-12-03 16:19:01] SINAN dengue 2011: 102 notificações em SJB; 24 confirmadas.
+[2026-12-03 16:20:13] SINAN dengue 2012: 17 notificações em SJB; 8 confirmadas.
+[2026-12-03 16:22:44] SINAN dengue 2013: 213 notificações em SJB; 56 confirmadas.
+[2026-12-03 16:24:09] SINAN dengue 2014: 4 notificações em SJB; 3 confirmadas.
+[2026-12-03 16:28:49] SINAN dengue 2015: 51 notificações em SJB; 16 confirmadas.
+[2026-12-03 16:30:40] SINAN dengue 2016: 12 notificações em SJB; 7 confirmadas.
+[2026-12-03 16:31:01] SINAN dengue 2017: 3 notificações em SJB; 1 confirmadas.
+[2026-12-03 16:31:37] SINAN dengue 2018: 41 notificações em SJB; 8 confirmadas.
+[2026-12-03 16:35:49] SINAN dengue 2019: 36 notificações em SJB; 10 confirmadas.
+[2026-12-03 16:38:10] SINAN dengue 2020: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 16:39:39] SINAN dengue 2021: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 16:40:08] DADOS INDISPONÍVEIS [SINAN dengue] ano 2022.
+[2026-12-03 16:40:14] DADOS INDISPONÍVEIS [SINAN dengue] ano 2023.
+[2026-12-03 16:40:33] DADOS INDISPONÍVEIS [SINAN dengue] ano 2024.
+[2026-12-03 16:44:13] SINAN dengue 2025: 6 notificações em SJB; 5 confirmadas.
+[2026-12-03 16:59:28] ODS organizados: 17 objetivos; menores escores: 14, 15, 5.
+[2026-12-03 17:01:02] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:01:03] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:01:05] ODS organizados: 17 objetivos; menores escores: 14, 15, 9.
+[2026-12-03 17:03:00] SINAN-DENGUE 2020: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:03:58] SINAN-DENGUE 2021: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:04:38] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:04:38] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:06:47] Cache vazio gravado para dengue 2022, 2023 e 2024. O DataSUS não disponibilizou esses arquivos na coleta anterior.
+[2026-12-03 17:06:48] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:06:48] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:06:49] DADOS INDISPONÍVEIS [SINAN-CHIKUNGUNYA] ano 2010.
+[2026-12-03 17:06:50] DADOS INDISPONÍVEIS [SINAN-CHIKUNGUNYA] ano 2011.
+[2026-12-03 17:06:51] DADOS INDISPONÍVEIS [SINAN-CHIKUNGUNYA] ano 2012.
+[2026-12-03 17:06:51] DADOS INDISPONÍVEIS [SINAN-CHIKUNGUNYA] ano 2013.
+[2026-12-03 17:06:53] SINAN-CHIKUNGUNYA 2014: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:06:56] SINAN-CHIKUNGUNYA 2015: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:07:11] SINAN-CHIKUNGUNYA 2016: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:07:23] SINAN-CHIKUNGUNYA 2017: 1 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:07:30] SINAN-CHIKUNGUNYA 2018: 389 notificações em SJB; 93 confirmadas.
+[2026-12-03 17:07:40] SINAN-CHIKUNGUNYA 2019: 1133 notificações em SJB; 198 confirmadas.
+[2026-12-03 17:07:46] SINAN-CHIKUNGUNYA 2020: 3 notificações em SJB; 3 confirmadas.
+[2026-12-03 17:08:30] Cache vazio gravado para chikungunya 2010 a 2013. O DataSUS não disponibilizou esses arquivos.
+[2026-12-03 17:08:33] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:08:33] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:08:41] Clima: usando a estação A620, a mais próxima de São João da Barra.
+[2026-12-03 17:08:42] Clima 2010: 8756 registros horários baixados.
+[2026-12-03 17:08:42] Clima 2011: 8704 registros horários baixados.
+[2026-12-03 17:08:42] Clima 2012: 8774 registros horários baixados.
+[2026-12-03 17:08:42] Clima 2013: 8738 registros horários baixados.
+[2026-12-03 17:08:42] Clima 2014: 8417 registros horários baixados.
+[2026-12-03 17:08:43] Clima 2015: 8012 registros horários baixados.
+[2026-12-03 17:08:43] Clima 2016: 6629 registros horários baixados.
+[2026-12-03 17:08:43] Clima 2017: 8760 registros horários baixados.
+[2026-12-03 17:08:43] Clima 2018: 8712 registros horários baixados.
+[2026-12-03 17:08:44] Clima 2019: 8760 registros horários baixados.
+[2026-12-03 17:08:44] Clima 2020: 8397 registros horários baixados.
+[2026-12-03 17:08:44] Clima 2021: 5287 registros horários baixados.
+[2026-12-03 17:08:45] Clima 2022: 8752 registros horários baixados.
+[2026-12-03 17:08:45] Clima 2023: 8759 registros horários baixados.
+[2026-12-03 17:08:45] Clima 2024: 7116 registros horários baixados.
+[2026-12-03 17:08:46] Clima 2025: 8354 registros horários baixados.
+[2026-12-03 17:08:49] SINAN-CHIKUNGUNYA 2021: 8 notificações em SJB; 4 confirmadas.
+[2026-12-03 17:08:50] Arquivo diário salvo: dados/tratados/clima_sjb_2010_2025.csv (5755 linhas).
+[2026-12-03 17:08:50] Arquivo mensal salvo: dados/tratados/clima_sjb_mensal_2010_2025.csv (192 linhas).
+[2026-12-03 17:08:50] Série anual salva para figura.
+[2026-12-03 17:09:20] SINAN-CHIKUNGUNYA 2022: 4 notificações em SJB; 1 confirmadas.
+[2026-12-03 17:09:47] SINAN-CHIKUNGUNYA 2023: 21 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:10:34] SINAN-CHIKUNGUNYA 2024: 9 notificações em SJB; 7 confirmadas.
+[2026-12-03 17:11:03] SINAN-CHIKUNGUNYA 2025: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:11:04] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2010.
+[2026-12-03 17:11:05] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2011.
+[2026-12-03 17:11:06] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2012.
+[2026-12-03 17:11:07] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2013.
+[2026-12-03 17:11:08] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2014.
+[2026-12-03 17:11:13] SINAN-ZIKA 2015: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:11:34] SINAN-ZIKA 2016: 13 notificações em SJB; 9 confirmadas.
+[2026-12-03 17:11:38] SINAN-ZIKA 2017: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:11:41] SINAN-ZIKA 2018: 4 notificações em SJB; 3 confirmadas.
+[2026-12-03 17:11:45] SINAN-ZIKA 2019: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:11:48] SINAN-ZIKA 2020: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:11:51] SINAN-ZIKA 2021: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:11:55] SINAN-ZIKA 2022: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:00] SINAN-ZIKA 2023: 8 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:04] SINAN-ZIKA 2024: 1 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:08] SINAN-ZIKA 2025: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:12] SINAN-LEPTOSPIROSE 2010: 1 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:17] SINAN-LEPTOSPIROSE 2011: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:21] SINAN-LEPTOSPIROSE 2012: 1 notificações em SJB; 1 confirmadas.
+[2026-12-03 17:12:26] SINAN-LEPTOSPIROSE 2013: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:31] SINAN-LEPTOSPIROSE 2014: 3 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:36] SINAN-LEPTOSPIROSE 2015: 1 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:41] SINAN-LEPTOSPIROSE 2016: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:45] SINAN-LEPTOSPIROSE 2017: 1 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:49] SINAN-LEPTOSPIROSE 2018: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:12:54] SINAN-LEPTOSPIROSE 2019: 2 notificações em SJB; 1 confirmadas.
+[2026-12-03 17:12:58] SINAN-LEPTOSPIROSE 2020: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:13:00] SINAN-LEPTOSPIROSE 2021: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:13:05] SINAN-LEPTOSPIROSE 2022: 3 notificações em SJB; 1 confirmadas.
+[2026-12-03 17:13:10] SINAN-LEPTOSPIROSE 2023: 0 notificações em SJB; 0 confirmadas.
+[2026-12-03 17:13:17] SINAN-LEPTOSPIROSE 2024: 1 notificações em SJB; 1 confirmadas.
+[2026-12-03 17:13:22] SINAN-LEPTOSPIROSE 2025: 8 notificações em SJB; 2 confirmadas.
+[2026-12-03 17:13:30] SIM 2010: 234 óbitos em SJB; respiratórias 25; desastres X30-X39 0.
+[2026-12-03 17:13:35] SIM 2011: 259 óbitos em SJB; respiratórias 29; desastres X30-X39 0.
+[2026-12-03 17:13:39] SIM 2012: 301 óbitos em SJB; respiratórias 42; desastres X30-X39 0.
+[2026-12-03 17:13:45] SIM 2013: 290 óbitos em SJB; respiratórias 33; desastres X30-X39 0.
+[2026-12-03 17:13:52] SIM 2014: 299 óbitos em SJB; respiratórias 40; desastres X30-X39 0.
+[2026-12-03 17:13:59] SIM 2015: 331 óbitos em SJB; respiratórias 45; desastres X30-X39 0.
+[2026-12-03 17:14:06] SIM 2016: 296 óbitos em SJB; respiratórias 49; desastres X30-X39 0.
+[2026-12-03 17:14:14] SIM 2017: 348 óbitos em SJB; respiratórias 43; desastres X30-X39 0.
+[2026-12-03 17:14:20] SIM 2018: 288 óbitos em SJB; respiratórias 48; desastres X30-X39 0.
+[2026-12-03 17:14:26] SIM 2019: 337 óbitos em SJB; respiratórias 49; desastres X30-X39 0.
+[2026-12-03 17:14:32] SIM 2020: 419 óbitos em SJB; respiratórias 36; desastres X30-X39 0.
+[2026-12-03 17:14:39] SIM 2021: 522 óbitos em SJB; respiratórias 34; desastres X30-X39 0.
+[2026-12-03 17:14:47] SIM 2022: 400 óbitos em SJB; respiratórias 44; desastres X30-X39 0.
+[2026-12-03 17:14:53] SIM 2023: 359 óbitos em SJB; respiratórias 39; desastres X30-X39 0.
+[2026-12-03 17:14:59] SIM 2024: 421 óbitos em SJB; respiratórias 67; desastres X30-X39 0.
+[2026-12-03 17:15:05] SIM 2025: 399 óbitos em SJB; respiratórias 69; desastres X30-X39 0.
+[2026-12-03 17:15:05] Saúde consolidada: dados/tratados/saude_sjb_2010_2025.csv (96 linhas). Dengue: 16; chikungunya: 16; zika: 11; leptospirose: 16; SIM: 16.
+[2026-12-03 17:15:19] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:15:19] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:15:20] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2010.
+[2026-12-03 17:15:21] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2011.
+[2026-12-03 17:15:21] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2012.
+[2026-12-03 17:15:22] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2013.
+[2026-12-03 17:15:23] DADOS INDISPONÍVEIS [SINAN-ZIKA] ano 2014.
+[2026-12-03 17:15:23] Saúde consolidada: dados/tratados/saude_sjb_2010_2025.csv (96 linhas). Dengue: 13; chikungunya: 12; zika: 11; leptospirose: 16; SIM: 16.
+[2026-12-03 17:15:27] Cache vazio gravado para zika 2010 a 2014. O DataSUS não disponibilizou esses arquivos.
+[2026-12-03 17:15:28] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:15:28] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:15:29] Saúde consolidada: dados/tratados/saude_sjb_2010_2025.csv (96 linhas). Dengue: 13; chikungunya: 12; zika: 16; leptospirose: 16; SIM: 16.
+[2026-12-03 17:15:47] População carregada do arquivo tratado, sem novo download.
+[2026-12-03 17:15:47] Cache de dengue aproveitado do arquivo bruto já existente.
+[2026-12-03 17:15:48] Saúde consolidada: dados/tratados/saude_sjb_2010_2025.csv (96 linhas). Dengue: 13; chikungunya: 12; zika: 11; leptospirose: 16; SIM: 16.

@@ -1,0 +1,21 @@
+Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unidade de Medida,Valor,Município (Código),Município,Ano (Código),Ano,Variável (Código),Variável,Tipo de esgotamento sanitário (Código),Tipo de esgotamento sanitário
+6,Município,1020,Unidades,14464,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,46292,Total
+6,Município,1020,Unidades,3842,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,46290,"Rede geral, rede pluvial ou fossa ligada à rede"
+6,Município,1020,Unidades,3238,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,72110,Rede geral ou pluvial
+6,Município,1020,Unidades,604,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,72111,Fossa séptica ou fossa filtro ligada à rede
+6,Município,1020,Unidades,5389,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,72112,Fossa séptica ou fossa filtro não ligada à rede
+6,Município,1020,Unidades,5195,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,72113,Fossa rudimentar ou buraco
+6,Município,1020,Unidades,13,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,92858,Vala
+6,Município,1020,Unidades,18,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,72114,"Rio, lago, córrego ou mar"
+6,Município,1020,Unidades,5,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,72115,Outra forma
+6,Município,1020,Unidades,2,3305000,São João da Barra (RJ),2022,2022,381,Domicílios particulares permanentes ocupados,92861,Não tinham banheiro nem sanitário
+6,Município,2,Percentual,100,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,46292,Total
+6,Município,2,Percentual,26.56,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,46290,"Rede geral, rede pluvial ou fossa ligada à rede"
+6,Município,2,Percentual,22.39,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,72110,Rede geral ou pluvial
+6,Município,2,Percentual,4.18,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,72111,Fossa séptica ou fossa filtro ligada à rede
+6,Município,2,Percentual,37.26,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,72112,Fossa séptica ou fossa filtro não ligada à rede
+6,Município,2,Percentual,35.92,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,72113,Fossa rudimentar ou buraco
+6,Município,2,Percentual,0.09,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,92858,Vala
+6,Município,2,Percentual,0.12,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,72114,"Rio, lago, córrego ou mar"
+6,Município,2,Percentual,0.03,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,72115,Outra forma
+6,Município,2,Percentual,0.01,3305000,São João da Barra (RJ),2022,2022,1000381,Domicílios particulares permanentes ocupados - percentual do total geral,92861,Não tinham banheiro nem sanitário

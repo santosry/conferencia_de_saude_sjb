@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Sessões e temporários
+.Renviron
+tmp/
+temp/
+
+# Arquivos grandes de download
+dados/brutos/rmet/*.zip
+dados/brutos/clima_horario_*.rds
+
+# Saídas que podem ser recriadas
+resultados/*.log

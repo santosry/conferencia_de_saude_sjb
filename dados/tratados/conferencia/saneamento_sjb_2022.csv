@@ -1,0 +1,4 @@
+indicador,valor,total,percentual,fonte
+domicilios_com_rede_geral_como_principal_abastecimento,11112,14464,76.8,"IBGE, Censo 2022, SIDRA 6803"
+domicilios_com_rede_geral_ou_fossa_ligada_a_rede,3842,14464,26.6,"IBGE, Censo 2022, SIDRA 6805"
+domicilios_sem_banheiro_nem_sanitario,2,14464,0,"IBGE, Censo 2022, SIDRA 6805"
