@@ -166,6 +166,82 @@ O SIH foi baixado para 2023 a 2025. A série pode ser ampliada mudando `anos_sih
 - `docs/fontes.md`: descrição dos documentos usados.
 - `docs/dados_conferencia.md`: situação dos dados baixados e pendências para a conferência municipal de saúde.
 
+## Resultados
+
+### Clima
+
+![Série anual de temperatura e chuva em São João da Barra](figuras/fig01_clima_sjb.png)
+
+A estação A620 registrou média anual de 24,0 °C entre 2010 e 2025. As médias anuais ficaram entre 23,0 °C e 25,1 °C. A chuva acumulada variou de 327 mm a 980 mm no período. A série mostra anos mais secos e anos mais chuvosos, o que ajuda a comparar os picos de arboviroses com a disponibilidade de água e as condições de temperatura.
+
+### Arboviroses
+
+![Casos confirmados de dengue, chikungunya e zika](figuras/fig02_arboviroses_sjb.png)
+
+Dengue teve o maior pico em 2010, com 131 casos confirmados. Chikungunya cresceu a partir de 2018 e chegou a 198 casos em 2019. Zika teve o maior registro em 2016, com 9 casos. Os anos de 2022 a 2024 não tinham arquivo de dengue disponível no DataSUS no momento da coleta. Chikungunya ficou sem arquivo de 2010 a 2013 e zika de 2010 a 2014.
+
+### ODS
+
+![Desempenho dos ODS em São João da Barra](figuras/fig03_ods_sjb.png)
+
+O índice geral do município é 54,84, classificado como médio. Os melhores resultados estão nos ODS 12 (100,0), 7 (94,7) e 6 (83,7). Os menores escores estão nos ODS 14 (6,2), 15 (25,1) e 9 (33,1). A leitura sugere avanço em energia, água e consumo, mas fragilidade em vida na água, vida terrestre e infraestrutura.
+
+### Linha de costa
+
+![Variação da linha de costa entre Atafona e Grussaí](figuras/fig04_linha_costa_atafona.png)
+
+Os perfis P3, P4 e P5 apresentam erosão extrema no período de 1954 a 2018, com taxas de -5,39, -4,71 e -3,88 m/ano. Os perfis P8, P9 e P10 apresentam acreção, com taxas entre 3,22 e 3,43 m/ano. O contraste mostra que a erosão em Atafona ocorre junto com avanço da linha de costa em Grussaí.
+
+### Data centers
+
+![Área reservada pela Yamna no Açu](figuras/fig05a_data_centers_area.png)
+
+A Yamna reservou 20 hectares no Porto do Açu, com direito preferencial de expansão para outros 20 hectares.
+
+![Capacidade elétrica anunciada de data centers](figuras/fig05b_data_centers_capacidade.png)
+
+A primeira fase do projeto no Açu prevê 250 MW. Os exemplos internacionais citados na reportagem são bem maiores: cerca de 2.000 MW para o complexo Colossus, da xAI, e mais de 30.000 MW nos anúncios agregados da OpenAI. Os números têm escopos diferentes e servem como ordem de grandeza, não como comparação direta.
+
+![Data centers em Loudoun County](figuras/fig05c_data_centers_loudoun.png)
+
+Loudoun County, na Virgínia, tem 199 data centers em operação e cerca de 30 planejados. O caso ajuda a visualizar como a concentração de empreendimentos transforma energia, água e uso do solo em uma mesma região.
+
+### Internações hospitalares
+
+![Internações por grupo de causa em São João da Barra](figuras/fig06_internacoes_sjb.png)
+
+Em 2023, o SIH registrou 76 internações por arboviroses, 527 por doenças respiratórias e 12 por doenças de veiculação hídrica. Em 2024 foram 60, 509 e 14. Em 2025, os valores foram 2, 540 e 28. As doenças respiratórias concentram a maior carga e também o maior número de óbitos: 32 em 2023, 49 em 2024 e 57 em 2025. O ano de 2025 ainda está sujeito a atualização.
+
+### Saneamento
+
+![Indicadores de saneamento em São João da Barra](figuras/fig07_saneamento_sjb.png)
+
+No Censo 2022, 76,8% dos domicílios usavam a rede geral como principal forma de abastecimento de água. Apenas 26,6% tinham esgoto em rede geral, rede pluvial ou fossa ligada à rede. Dois domicílios não tinham banheiro nem sanitário, o que representa 0,01% do total.
+
+### População por setor censitário
+
+![População por setor censitário em São João da Barra](figuras/fig08_populacao_setores_sjb.png)
+
+O município tem 152 setores censitários e 36.573 habitantes no Censo 2022. A densidade mediana é de cerca de 885 habitantes por km². Os setores mais escuros concentram a maior população e ajudam a localizar áreas prioritárias para vigilância, atenção primária e saneamento.
+
+### Saúde da mulher e da criança
+
+![Indicadores de nascimento em São João da Barra](figuras/fig09_sinasc_sjb.png)
+
+O SINASC registrou 2.618 nascimentos entre 2020 e 2024. No conjunto, 8,4% nasceram com baixo peso, 9,5% foram prematuros e 79,6% tiveram sete ou mais consultas de pré-natal. A prematuridade subiu de 6,9% em 2020 para 11,4% em 2024, enquanto a cobertura de sete ou mais consultas passou de 77,7% para 82,8%.
+
+### Equipes de saúde
+
+![Equipes de saúde em São João da Barra](figuras/fig10_equipes_sjb.png)
+
+O CNES de dezembro de 2025 registra 12 equipes de Saúde da Família, 19 equipes de Saúde Bucal e 2 equipes de Atenção Primária. A distribuição ajuda a discutir cobertura e organização territorial da atenção básica.
+
+### Poluição do ar
+
+![Mortalidade atribuível à poluição do ar no Rio de Janeiro](figuras/fig11_vigiar_rj.png)
+
+O VIGIAR estima óbitos atribuíveis à poluição do ar no estado do Rio de Janeiro. Os dados são estaduais porque a API do painel não retornou a base municipal completa de São João da Barra. As estimativas servem como contexto para o debate sobre qualidade do ar e saúde, mas não substituem uma série municipal.
+
 ## Fontes
 
 | Arquivo | Uso no projeto |
